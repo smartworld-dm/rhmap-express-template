@@ -4,7 +4,7 @@
   "description": "A Red Hat Mobile Cloud Application template that uses express.",
   "main": "application.js",
   "scripts": {
-    "start": "env NODE_PATH=. FH_USE_LOCAL_DB=true nodemon application.js | bunyan",
+    "start": "node init && env NODE_PATH=. FH_USE_LOCAL_DB=true nodemon application.js | bunyan",
     "jshint": "jshint lib/**/*.js",
     "analysis": "plato -d analysis $(find ./lib -name \"*.js\" -not -name \"*.test.js\")",
     "test": "npm run-script jshint && npm run unit && npm run-script coverage && npm run-script check-coverage",
